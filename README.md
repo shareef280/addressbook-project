@@ -1,24 +1,32 @@
-# Address Book Management System (C)
+# 📒 Address Book Management System (C)
 
-## Description
-A C-based application to store and manage contacts with file handling.
+## 📌 Description
+A console-based Address Book application developed in C to manage contacts efficiently.
 
-## Features
+## 🚀 Features
 - Add Contact
-- Search Contact
+- Search Contact (Name / Mobile / Email)
 - Edit Contact
 - Delete Contact
 - Display Contacts
-- Persistent storage using file
+- Persistent Storage using File Handling
 
-## Technologies
+## 🛠️ Technologies Used
 - C Programming
 - Structures
 - File Handling
+- String Handling
 
-## How to Run
+## ▶️ How to Run
 gcc main.c contact.c validation.c -o addressbook
 ./addressbook
 
-## Author
-Shareef Sab
+## 📂 Project Structure
+main.c
+contact.c
+validation.c
+contact.h
+addressbook.txt
+
+## 👨‍💻 Author
+Shareef
